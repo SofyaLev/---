@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\Desktop\\ООП\\VendingMachine\\VendingMachine.csproj": {}
+    "C:\\Users\\sofya\\RiderProjects\\OOP\\VendingMachine\\VendingMachine.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\Desktop\\ООП\\VendingMachine\\VendingMachine.csproj": {
+    "C:\\Users\\sofya\\RiderProjects\\OOP\\VendingMachine\\VendingMachine.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\Desktop\\ООП\\VendingMachine\\VendingMachine.csproj",
+        "projectUniqueName": "C:\\Users\\sofya\\RiderProjects\\OOP\\VendingMachine\\VendingMachine.csproj",
         "projectName": "VendingMachine",
-        "projectPath": "C:\\Users\\User\\Desktop\\ООП\\VendingMachine\\VendingMachine.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\Desktop\\ООП\\VendingMachine\\obj\\",
+        "projectPath": "C:\\Users\\sofya\\RiderProjects\\OOP\\VendingMachine\\VendingMachine.csproj",
+        "packagesPath": "C:\\Users\\sofya\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\sofya\\RiderProjects\\OOP\\VendingMachine\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\sofya\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net6.0"
@@ -38,7 +38,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net6.0": {
@@ -77,7 +77,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100\\RuntimeIdentifierGraph.json"
         }
       }
     }
